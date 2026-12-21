@@ -47,7 +47,7 @@
           "const": "com.mbta.railds.io.frame.v1"
         },
         "data": {
-          "$ref": "com.mbta.railds.io.frame.v1.json#/"
+          "$ref": "com.mbta.railds.io.frame.v1.json"
         }
       }
     },
@@ -57,7 +57,7 @@
           "const": "com.mbta.railds.control-system.variables.v1"
         },
         "data": {
-          "$ref": "com.mbta.railds.control-system.variables.v1.json#/"
+          "$ref": "com.mbta.railds.control-system.variables.v1.json"
         }
       }
     },
@@ -67,7 +67,7 @@
           "const": "com.mbta.railds.asset.event.v1"
         },
         "data": {
-          "$ref": "com.mbta.railds.asset.event.v1.json#/"
+          "$ref": "com.mbta.railds.asset.event.v1.json"
         }
       }
     }
